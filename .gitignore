@@ -1,0 +1,33 @@
+# ── 数据与结果 ──
+result/                 # 实验结果（成功率/耗时/视频），不上传 GitHub
+
+# ── 训练产物 ──
+gap_cache_*/            # Stage 1 latent 缓存
+*.pt                    # 权重（gap_*.pt）
+*.ckpt                  # LeWM checkpoint
+*.npy                   # 缓存索引 / test_ep_ids
+
+# ── 数据文件 ──
+*.h5
+*.h5.zst
+*.zst
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Hydra / wandb / 日志 ──
+outputs/
+multirun/
+wandb/
+*.log
+
+# ── 编辑器 / 系统 ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

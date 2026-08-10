@@ -1,0 +1,10 @@
+GAP vs CEM 规划耗时对比（同 seed，同 eval 起点，公平口径）
+
+指标                    CEM          GAP
+规划 mean (ms)      7552.44        17.26
+每帧规划 (ms)        302.10         3.45
+规划吞吐 (次/秒)        0.1          57.9
+总评估 wall (s)       30.3           8.8
+
+口径: CEM batch_size=50 | GAP recompute_goal=True
+每帧规划 = 规划mean / 单次覆盖帧数（CEM 25 帧/次，GAP 5 帧/次）

@@ -1,0 +1,16 @@
+# GAP — Goal-Attention Predictor 核心依赖
+# 其余为可移植的纯 PyTorch 代码；stable_* 为 LeWM 上游包（见 README）
+
+torch>=2.0
+torchvision
+numpy
+scikit-learn
+einops
+tqdm
+hydra-core
+omegaconf
+lightning
+wandb
+hdf5plugin
+stable_pretraining
+stable_worldmodel
