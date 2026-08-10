@@ -35,6 +35,32 @@ GAP:  f(z_t, z_goal, h)  →  一段完整的动作块序列
 > CEM 单次规划覆盖 25 帧（重规划间隔），GAP 单次规划覆盖 5 帧；上表按"每帧耗时"归一化对比。
 > 注：CEM 在每环境上跑 5 个种子，GAP 跑 10 个种子，种子一一对应（前 5 个一致）。
 
+### 成功演示（GAP 单次前向规划，三栏 = Ours | CEM | 目标）
+
+<p align="center">
+  <img src="assets/videos/tworoom1.gif" width="30%">
+  <img src="assets/videos/tworoom2.gif" width="30%">
+</p>
+<p align="center"><b>TwoRoom</b></p>
+
+<p align="center">
+  <img src="assets/videos/cube1.gif" width="30%">
+  <img src="assets/videos/cube2.gif" width="30%">
+</p>
+<p align="center"><b>Cube</b></p>
+
+<p align="center">
+  <img src="assets/videos/reacher1.gif" width="30%">
+  <img src="assets/videos/reacher2.gif" width="30%">
+</p>
+<p align="center"><b>Reacher</b></p>
+
+<p align="center">
+  <img src="assets/videos/pusht1.gif" width="30%">
+  <img src="assets/videos/pusht2.gif" width="30%">
+</p>
+<p align="center"><b>PushT</b></p>
+
 ---
 
 ## 方法
@@ -79,6 +105,7 @@ GAP/
 ├── LICENSE
 ├── assets/
 │   ├── GAP.png                # GapActor 架构图
+│   ├── videos/                # 成功演示 GIF（4 个环境各 2 段，Ours | CEM | 目标）
 │   └── lewm.gif
 ├── config/
 │   ├── eval/                  # 评估配置：cube / pusht / reacher / tworoom + solver
